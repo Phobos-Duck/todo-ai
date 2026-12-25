@@ -1,0 +1,7 @@
+client/node_modules/
+client/build/
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+.env

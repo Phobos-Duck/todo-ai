@@ -1,0 +1,40 @@
+PROJECT_NAME           = "TODO AI"
+PROJECT_BRIEF          = "Веб-приложение для управления задачами с использованием ИИ"
+OUTPUT_DIRECTORY       = docs
+CREATE_SUBDIRS         = NO
+OUTPUT_LANGUAGE        = Russian
+
+INPUT                  = client/src translator.py
+INPUT_ENCODING         = UTF-8
+FILE_PATTERNS          = *.js *.py
+RECURSIVE              = YES
+EXTENSION_MAPPING      = js=JavaScript
+EXCLUDE                = client/node_modules client/build docs
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_METHODS  = YES
+EXTRACT_ANON_NSPACES   = YES
+JAVADOC_AUTOBRIEF      = YES
+OPTIMIZE_OUTPUT_JAVA   = NO
+MARKDOWN_SUPPORT       = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+GENERATE_XML           = NO
+GENERATE_MAN            = NO
+GENERATE_RTF            = NO
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+QUIET                  = NO
+WARN_AS_ERROR          = NO
+INPUT_FILTER           =
+FILTER_PATTERNS        =
+FILE_VERSION_FILTER    =
+LAYOUT_FILE            =
+

@@ -1,0 +1,295 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>TODO AI: Файл client/src/App.js</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">TODO AI
+   </div>
+   <div id="projectbrief">Веб-приложение для управления задачами с использованием ИИ</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_app_8js.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Файл App.js</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><a href="_app_8js_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Переменные</h2></td></tr>
+<tr class="memitem:a8e6a862a904cf8b07c69fae7c44a1a04" id="r_a8e6a862a904cf8b07c69fae7c44a1a04"><td class="memItemLeft"><a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8e6a862a904cf8b07c69fae7c44a1a04">React</a></td></tr>
+<tr class="memitem:a57d2ad248a429663bbed8283da478639" id="r_a57d2ad248a429663bbed8283da478639"><td class="memItemLeft"><a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> <a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> axios from&#160;</td><td class="memItemRight"><a class="el" href="#a57d2ad248a429663bbed8283da478639">axios</a> { useEffect, useMemo, useState } from &quot;react&quot;</td></tr>
+<tr class="memitem:a59be084da8908b7d77ff34b25cd84488" id="r_a59be084da8908b7d77ff34b25cd84488"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> { Check, Pencil, Plus, Languages, Trash2, X, CalendarDays, UserPlus, ListTodo, LogOut, Loader2, User, LockKeyhole } from &quot;lucide-react&quot;</td></tr>
+<tr class="memitem:ab4bd2f84043cc1d11669c50ded519a21" id="r_ab4bd2f84043cc1d11669c50ded519a21"><td class="memItemLeft"><a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> <a class="el" href="#a912a4174d0964c777b84f95e11e177b6">App</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab4bd2f84043cc1d11669c50ded519a21">css</a></td></tr>
+<tr class="memitem:a28bafe886456c1db3c11a2810bf51cf2" id="r_a28bafe886456c1db3c11a2810bf51cf2"><td class="memItemLeft">const&#160;</td><td class="memItemRight"><a class="el" href="#a28bafe886456c1db3c11a2810bf51cf2">api</a> = axios.create({ baseURL: process.env.REACT_APP_API_URL || &quot;&quot; })</td></tr>
+<tr class="memitem:a8fe0b0cdeec68356b93f382c5cb53fdb" id="r_a8fe0b0cdeec68356b93f382c5cb53fdb"><td class="memItemLeft">const&#160;</td><td class="memItemRight"><a class="el" href="#a8fe0b0cdeec68356b93f382c5cb53fdb">languages</a></td></tr>
+<tr class="memitem:adb38a19ecd2f8843094d521544862f29" id="r_adb38a19ecd2f8843094d521544862f29"><td class="memItemLeft">const&#160;</td><td class="memItemRight"><a class="el" href="#adb38a19ecd2f8843094d521544862f29">emptyForm</a> = { text_task: &quot;&quot;, comment: &quot;&quot;, worker_id: 0, user_id: 0, time: &quot;&quot;, language: &quot;ru&quot; }</td></tr>
+<tr class="memitem:a912a4174d0964c777b84f95e11e177b6" id="r_a912a4174d0964c777b84f95e11e177b6"><td class="memItemLeft">export default&#160;</td><td class="memItemRight"><a class="el" href="#a912a4174d0964c777b84f95e11e177b6">App</a> ()</td></tr>
+<tr class="memdesc:a912a4174d0964c777b84f95e11e177b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Главный компонент приложения TODO AI.  <br /></td></tr>
+</table>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Переменные</h2>
+<a id="a28bafe886456c1db3c11a2810bf51cf2" name="a28bafe886456c1db3c11a2810bf51cf2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28bafe886456c1db3c11a2810bf51cf2">&#9670;&#160;</a></span>api</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const api = axios.create({ baseURL: process.env.REACT_APP_API_URL || &quot;&quot; })</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00006">6</a></p>
+
+</div>
+</div>
+<a id="a912a4174d0964c777b84f95e11e177b6" name="a912a4174d0964c777b84f95e11e177b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a912a4174d0964c777b84f95e11e177b6">&#9670;&#160;</a></span>App</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">function App </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Главный компонент приложения TODO AI. </p>
+<p>Обеспечивает отображение пользовательского интерфейса, управление задачами, регистрацию пользователей, календарь и перевод задач между поддерживаемыми языками.</p>
+<dl class="section user"><dt>Загрузка данных</dt><dd>loadData() — загружает задачи и список пользователей с сервера.</dd></dl>
+<dl class="section user"><dt>Работа с формами</dt><dd>handleChange() — изменяет значения полей формы задачи. handleRegistrationChange() — изменяет поля регистрации.</dd></dl>
+<dl class="section user"><dt>Управление задачами</dt><dd>saveTask() — создаёт новую задачу или сохраняет изменения. editTask() — заполняет форму данными выбранной задачи. toggleTask() — изменяет статус выполнения задачи. deleteTask() — удаляет задачу после подтверждения.</dd></dl>
+<dl class="section user"><dt>Пользователи</dt><dd>registerUser() — регистрирует нового пользователя.</dd></dl>
+<dl class="section user"><dt>Перевод</dt><dd>translateTasks() — выполняет перевод задач.</dd></dl>
+<dl class="section user"><dt>Дополнительные операции</dt><dd>formatDate() — форматирует дату. userName() — возвращает имя пользователя по идентификатору. calendarGroups — группирует задачи для отображения в календаре. </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00186">186</a></p>
+
+</div>
+</div>
+<a id="a57d2ad248a429663bbed8283da478639" name="a57d2ad248a429663bbed8283da478639"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57d2ad248a429663bbed8283da478639">&#9670;&#160;</a></span>axios</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> <a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> axios from axios { useEffect, useMemo, useState } from &quot;react&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00002">2</a></p>
+
+</div>
+</div>
+<a id="ab4bd2f84043cc1d11669c50ded519a21" name="ab4bd2f84043cc1d11669c50ded519a21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4bd2f84043cc1d11669c50ded519a21">&#9670;&#160;</a></span>css</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> <a class="el" href="#a912a4174d0964c777b84f95e11e177b6">App</a> css</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00004">4</a></p>
+
+</div>
+</div>
+<a id="adb38a19ecd2f8843094d521544862f29" name="adb38a19ecd2f8843094d521544862f29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb38a19ecd2f8843094d521544862f29">&#9670;&#160;</a></span>emptyForm</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const emptyForm = { text_task: &quot;&quot;, comment: &quot;&quot;, worker_id: 0, user_id: 0, time: &quot;&quot;, language: &quot;ru&quot; }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00017">17</a></p>
+
+</div>
+</div>
+<a id="a59be084da8908b7d77ff34b25cd84488" name="a59be084da8908b7d77ff34b25cd84488"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59be084da8908b7d77ff34b25cd84488">&#9670;&#160;</a></span>import</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">import { Check, Pencil, Plus, Languages, Trash2, X, CalendarDays, UserPlus, ListTodo, LogOut, Loader2, User, LockKeyhole } from &quot;lucide-react&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00003">3</a></p>
+
+</div>
+</div>
+<a id="a8fe0b0cdeec68356b93f382c5cb53fdb" name="a8fe0b0cdeec68356b93f382c5cb53fdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fe0b0cdeec68356b93f382c5cb53fdb">&#9670;&#160;</a></span>languages</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const languages</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Инициализатор</b><div class="fragment"><div class="line">                = [</div>
+<div class="line">  { value: <span class="stringliteral">&quot;ru&quot;</span>, label: <span class="stringliteral">&quot;Русский&quot;</span> },</div>
+<div class="line">  { value: <span class="stringliteral">&quot;en&quot;</span>, label: <span class="stringliteral">&quot;Английский&quot;</span> },</div>
+<div class="line">  { value: <span class="stringliteral">&quot;de&quot;</span>, label: <span class="stringliteral">&quot;Немецкий&quot;</span> },</div>
+<div class="line">]</div>
+</div><!-- fragment -->
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00012">12</a></p>
+
+</div>
+</div>
+<a id="a8e6a862a904cf8b07c69fae7c44a1a04" name="a8e6a862a904cf8b07c69fae7c44a1a04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e6a862a904cf8b07c69fae7c44a1a04">&#9670;&#160;</a></span>React</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a59be084da8908b7d77ff34b25cd84488">import</a> React</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">См. определение в файле <a class="el" href="_app_8js_source.html">App.js</a> строка <a class="el" href="_app_8js_source.html#l00001">1</a></p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_db3a54907829b36871118d03417739cd.html">client</a></li><li class="navelem"><a href="dir_b565d458ba0ce2faccd0ea2cd60c04eb.html">src</a></li><li class="navelem"><a href="_app_8js.html">App.js</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
